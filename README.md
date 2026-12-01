@@ -67,7 +67,7 @@ link: "https://bbbs.tfaforms.net/1234567",
 
 ### Contact details and "haven't heard from us" notes
 
-The email and Dialpad number are set once, in `contact` at the top of `steps.js`, and used everywhere: the contact block, the "Not sure, or haven't heard from us yet? Text, call, or email" note, and the draft-program note. Steps that wait on BBBS (district clearance, orientation, schedules) have `askUs: true`, which shows that note. Email addresses typed into step text become clickable automatically.
+The email and Dialpad number are set once, in `contact` at the top of `steps.js`, and used everywhere: the contact block, the "Not sure, or haven't heard from us yet? Text, call, or email" note, and the draft-program note. Steps that wait on BBBS (orientation, schedules) have `askUs: true`, which shows that note. Email addresses typed into step text become clickable automatically.
 
 ### Draft programs
 

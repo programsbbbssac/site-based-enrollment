@@ -412,13 +412,6 @@ window.SITE_CONTENT = {
           es: { title: "Obtenga su constancia de tuberculosis (TB clearance)", when: "", description: "Las personas voluntarias en las escuelas necesitan una constancia de tuberculosis (TB). Puede obtenerla con su médico o en una clínica. Envíe su comprobante por correo electrónico a programs@bbbs-sac.org.", linkText: "" }
         },
         {
-          id: "district-clearance", stage: "welcome",
-          link: "", linkEs: "", englishOnly: true, askUs: true,
-          en: { title: "Complete the school district volunteer clearance, if your school needs it", when: "", description: "Some school districts have their own volunteer paperwork and background check. We’ll tell you if your school needs it and send you what to fill out. If it doesn’t, check this step off.", linkText: "" },
-          // SPANISH REVIEW: legal (district background check)
-          es: { title: "Complete la autorización para voluntarios del distrito escolar, si su escuela la pide", when: "", description: "Algunos distritos escolares tienen sus propios formularios y su propia verificación de antecedentes para voluntarios. Le diremos si su escuela los pide y le enviaremos lo que debe llenar. Si no los pide, marque este paso como terminado.", linkText: "" }
-        },
-        {
           id: "orientation", stage: "orientation",
           link: "", linkEs: "", englishOnly: false, askUs: true,
           en: { title: "Attend New Volunteer Orientation", when: "We’ll email you the date and details.", description: "Learn what to expect as a mentor and how we keep students safe.", linkText: "" },
@@ -558,13 +551,6 @@ window.SITE_CONTENT = {
           es: { title: "Obtenga su constancia de tuberculosis (TB clearance)", when: "", description: "Las personas voluntarias en las escuelas necesitan una constancia de tuberculosis (TB). Puede obtenerla con su médico o en una clínica. Envíe su comprobante por correo electrónico a programs@bbbs-sac.org.", linkText: "" }
         },
         {
-          id: "district-clearance", stage: "welcome",
-          link: "", linkEs: "", englishOnly: true, askUs: true,
-          en: { title: "Complete the school district volunteer clearance, if your school needs it", when: "", description: "Some school districts have their own volunteer paperwork and background check. We’ll tell you if your school needs it and send you what to fill out. If it doesn’t, check this step off.", linkText: "" },
-          // SPANISH REVIEW: legal (district background check)
-          es: { title: "Complete la autorización para voluntarios del distrito escolar, si su escuela la pide", when: "", description: "Algunos distritos escolares tienen sus propios formularios y su propia verificación de antecedentes para voluntarios. Le diremos si su escuela los pide y le enviaremos lo que debe llenar. Si no los pide, marque este paso como terminado.", linkText: "" }
-        },
-        {
           id: "orientation", stage: "orientation",
           link: "", linkEs: "", englishOnly: false, askUs: true,
           en: { title: "Attend New Volunteer Orientation", when: "We’ll email you the date and details.", description: "Learn what to expect as a mentor and how we keep students safe.", linkText: "" },
@@ -697,13 +683,6 @@ window.SITE_CONTENT = {
           es: { title: "Tómese las huellas digitales con Live Scan", when: "", description: "Live Scan es una verificación de antecedentes con huellas digitales. Todos los mentores la necesitan. Descargue el formulario de Live Scan de nuestra página de recursos y llévelo a un lugar de Live Scan junto con una identificación con foto.", linkText: "Obtener el formulario de Live Scan" }
         },
         {
-          id: "site-requirements", stage: "welcome",
-          link: "", linkEs: "", englishOnly: false, askUs: true,
-          en: { title: "Complete any site requirements", when: "", description: "If your group sessions are held at a school, you may also need a TB clearance or school district paperwork. We’ll tell you what you need. Email any proof of clearance to programs@bbbs-sac.org. If you don’t need anything, check this step off.", linkText: "" },
-          // SPANISH REVIEW: legal (health and district requirements)
-          es: { title: "Complete los requisitos del lugar, si hay", when: "", description: "Si sus sesiones grupales son en una escuela, es posible que también necesite una constancia de tuberculosis (TB) o formularios del distrito escolar. Le diremos qué necesita. Envíe cualquier comprobante por correo electrónico a programs@bbbs-sac.org. Si no necesita nada, marque este paso como terminado.", linkText: "" }
-        },
-        {
           id: "orientation", stage: "orientation",
           link: "", linkEs: "", englishOnly: false, askUs: true,
           en: { title: "Attend mentor orientation", when: "We’ll email you the date and details.", description: "Learn how Big Futures sessions work and how we keep students safe.", linkText: "" },
@@ -804,13 +783,6 @@ window.SITE_CONTENT = {
           en: { title: "Complete your Big training", when: "", description: "Learn how to be a positive role model, plan fun activities, and keep Littles safe, including how to tell a trusted adult about any concerns.", linkText: "" },
           // SPANISH REVIEW: legal (safety reporting)
           es: { title: "Complete su capacitación como Big", when: "", description: "Aprenda a ser un ejemplo positivo, a planear actividades divertidas y a proteger a los Littles, incluyendo cómo avisar a un adulto de confianza si algo le preocupa.", linkText: "" }
-        },
-        {
-          id: "school-requirements", stage: "training",
-          link: "", linkEs: "", englishOnly: false, askUs: true,
-          en: { title: "Complete any school requirements", when: "", description: "Some schools need extra paperwork, like a TB clearance. We’ll tell you what your school needs. Email any proof of clearance to programs@bbbs-sac.org. If it doesn’t need anything, check this step off.", linkText: "" },
-          // SPANISH REVIEW: legal (health and school requirements)
-          es: { title: "Complete los requisitos de la escuela, si hay", when: "", description: "Algunas escuelas piden formularios adicionales, como una constancia de tuberculosis (TB). Le diremos qué necesita su escuela. Envíe cualquier comprobante por correo electrónico a programs@bbbs-sac.org. Si no necesita nada, marque este paso como terminado.", linkText: "" }
         },
         {
           id: "orientation", stage: "orientation",
